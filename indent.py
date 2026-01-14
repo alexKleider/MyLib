@@ -28,11 +28,15 @@ outfile = None
 indent = 0
 args = sys.argv
 arglen = len(args)
-print(f"{arglen=}")
+print(f"*******{arglen=}*******")
 if not arglen > 1:
     print("Usage:  indent.py infile [spaces2indent] [outfile]")
     print("At the very least, an input file must be specified!")
     sys.exit()
+for arg in args:
+    print(arg)
+_ = input()
+
 infile = args[1]
 if arglen >2:
     print("3 or more args")
