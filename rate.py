@@ -13,10 +13,12 @@ date = str(datetime.datetime.now())[:10]
 res = [f"Results for {date}",]
 lap = 1
 while True:
-    pace = input("Enter minutes and seconds as a tuple: ")
+    print("Enter minutes space seconds" +
+          "(blank if no more entries:)")
+    pace = input("mm ss: ")
     if not pace: break
     pace = [int(value) for value in pace.split()]
-    print(f"{pace[0]=}  {pace[1]=}")
+#   print(f"{pace[0]=}  {pace[1]=}")
     minutes = pace[0] + pace[1]/60
     hours = minutes/60
 #   hours = (pace[0] + pace[1]/60)/60
