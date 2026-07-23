@@ -7,7 +7,11 @@ import sys
 from pathlib import Path
 
 args = sys.argv
-for f_name in args[1:]:
+f_names = args[1:]
+if not f_names:
+    print("No file name specified; need a parameter.")
+    sys.exit()
+for f_name in f_names:
     if Path(f_name).is_file():
         yn = input(f"{f_name} exists, over write? (y/n): ")
         if yn and yn[0] in "nN":
