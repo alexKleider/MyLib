@@ -1,0 +1,15 @@
+
+# File: 2test_indent.txt
+
+This is a text file used to test the indent.py script
+which has been modified to use the argparse module.
+
+The one mandatory parameter is the name of an input file.
+It used to allow a second parameter (an iteger) which
+replaced the default of indenting by 6 spaces. This is now 
+set by the -i, --indent parameter.
+An output file can be set with the -o, --output parameter
+which defaults to d_outfile which is set to "indented.txt".
+Also available is a -v, --verbose version
+
+

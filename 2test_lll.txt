@@ -1,0 +1,11 @@
+
+# File: 2test_lll.txt
+
+This is a text file used to test the lll.py script which is a new version of limit_line_length.py using the argparse module.
+
+The one mandatory parameter is the name of an input file.
+Also available are options to change the default linelenght limit (-l, --line_length)
+and the name of an output file which defaults to "length_limited.txt".
+
+
+

@@ -33,6 +33,7 @@ parser.add_argument("-v", "--verbose",
 args = parser.parse_args()
 
 if args.verbose:
+    print("Running new_indent.py")
     for k, v in vars(args).items():
         print(f"{k} set to {v}")
 
@@ -43,4 +44,4 @@ with open(args.outfile, 'w') as dest:
         dest.write(' '*args.indent + line + '\n')
 
 if __name__ == "__main__":
-    print("Running new_indent.py")
+    pass
