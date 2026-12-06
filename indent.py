@@ -42,6 +42,7 @@ with open(args.infile, 'r') as source:
 with open(args.outfile, 'w') as dest:
     for line in text.split('\n'):
         dest.write(' '*args.indent + line + '\n')
+print(f"Indented data sent to {dest.name}.")
 
 if __name__ == "__main__":
     pass
